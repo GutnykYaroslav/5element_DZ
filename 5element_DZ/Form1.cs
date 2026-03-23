@@ -1,4 +1,4 @@
-namespace _5element_DZ
+п»їnamespace _5element_DZ
 {
     public partial class Form1 : Form
     {
@@ -17,11 +17,11 @@ namespace _5element_DZ
             
             if (cbFormal.Checked == true)
             {
-                result = "Доброго дня, шановний(а) " + name + "!";
+                result = "Р”РѕР±СЂРѕРіРѕ РґРЅСЏ, С€Р°РЅРѕРІРЅРёР№(Р°) " + name + "!";
             }
             else
             {
-                result = "Привіт, " + name + "!";
+                result = "РџСЂРёРІС–С‚, " + name + "!";
             }
 
             
